@@ -36,14 +36,14 @@
           <span class="font-semibold text-lg">Bar Sitting</span>
         </div>
         <nav class="hidden md:flex items-center gap-8">
-          <a href="#how-it-works" class="hover:text-brand.primary">How It Works</a>
-          <a href="#for-cafes" class="hover:text-brand.primary">For Cafés</a>
-          <a href="#for-baristas" class="hover:text-brand.primary">For Baristas</a>
-          <a href="#about" class="hover:text-brand.primary">About</a>
+          <a href="#how-it-works" class="hover:text-brand-primary">How It Works</a>
+          <a href="#for-cafes" class="hover:text-brand-primary">For Cafés</a>
+          <a href="#for-baristas" class="hover:text-brand-primary">For Baristas</a>
+          <a href="#about" class="hover:text-brand-primary">About</a>
         </nav>
         <div class="flex items-center gap-3">
           <a href="#" class="hidden sm:inline-flex text-sm px-3 py-2 rounded-md border border-neutral-200 hover:bg-neutral-50">Sign In</a>
-          <a href="#get-started" class="inline-flex text-sm px-4 py-2 rounded-md bg-brand.secondary text-black font-medium hover:brightness-95">Get Started</a>
+          <a href="#get-started" class="inline-flex text-sm px-4 py-2 rounded-md bg-brand-secondary text-black font-medium hover:brightness-95">Get Started</a>
         </div>
       </div>
     </header>

@@ -20,10 +20,10 @@
       <div>
         <h4 class="font-semibold mb-3">Quick Links</h4>
         <ul class="space-y-2 text-sm text-white/80">
-          <li><a class="hover:text-brand.secondary" href="#how-it-works">How it Works</a></li>
-          <li><a class="hover:text-brand.secondary" href="#for-cafes">For Cafés</a></li>
-          <li><a class="hover:text-brand.secondary" href="#for-baristas">For Baristas</a></li>
-          <li><a class="hover:text-brand.secondary" href="#about">About Us</a></li>
+          <li><a class="hover:text-brand-secondary" href="#how-it-works">How it Works</a></li>
+          <li><a class="hover:text-brand-secondary" href="#for-cafes">For Cafés</a></li>
+          <li><a class="hover:text-brand-secondary" href="#for-baristas">For Baristas</a></li>
+          <li><a class="hover:text-brand-secondary" href="#about">About Us</a></li>
         </ul>
       </div>
 
@@ -31,11 +31,12 @@
       <div>
         <h4 class="font-semibold mb-3">Support</h4>
         <ul class="space-y-2 text-sm text-white/80">
-          <li><a class="hover:text-brand.secondary" href="#help">Help Center</a></li>
-          <li><a class="hover:text-brand.secondary" href="#contact">Contact Us</a></li>
-          <li><a class="hover:text-brand.secondary" href="#terms">Terms of Service</a></li>
-          <li><a class="hover:text-brand.secondary" href="#privacy">Privacy Policy</a></li>
+          <li><a class="hover:text-brand-secondary" href="#help">Help Center</a></li>
+          <li><a class="hover:text-brand-secondary" href="#contact">Contact Us</a></li>
+          <li><a class="hover:text-brand-secondary" href="#terms">Terms of Service</a></li>
+          <li><a class="hover:text-brand-secondary" href="#privacy">Privacy Policy</a></li>
         </ul>
+      </div>
       </div>
 
       <!-- Get in Touch -->
@@ -44,21 +45,21 @@
         <ul class="space-y-3 text-sm">
           <li class="flex items-center gap-3">
             <!-- mail -->
-            <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand.secondary" fill="none" stroke="currentColor" stroke-width="1.8">
+            <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand-secondary" fill="none" stroke="currentColor" stroke-width="1.8">
               <path d="M4 6h16v12H4z"></path><path d="M22 6l-10 7L2 6"></path>
             </svg>
-            <a class="text-white/80 hover:text-brand.secondary" href="mailto:hello@barsitting.ie">hello@barsitting.ie</a>
+            <a class="text-white/80 hover:text-brand-secondary" href="mailto:hello@barsitting.ie">hello@barsitting.ie</a>
           </li>
           <li class="flex items-center gap-3">
             <!-- phone -->
-            <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand.secondary" fill="none" stroke="currentColor" stroke-width="1.8">
+            <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand-secondary" fill="none" stroke="currentColor" stroke-width="1.8">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2c-3.19-.35-6.18-1.86-8.57-4.25S5.43 10.37 5.08 7.18A2 2 0 0 1 7.05 5h3a2 2 0 0 1 2 1.72l.3 2a2 2 0 0 1-.57 1.65l-1.2 1.2a16 16 0 0 0 6.4 6.4l1.2-1.2a2 2 0 0 1 1.65-.57l2 .3A2 2 0 0 1 22 16.92z"></path>
             </svg>
-            <a class="text-white/80 hover:text-brand.secondary" href="tel:+35391123456">+353 91 123 456</a>
+            <a class="text-white/80 hover:text-brand-secondary" href="tel:+35391123456">+353 91 123 456</a>
           </li>
           <li class="flex items-center gap-3">
             <!-- location -->
-            <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand.secondary" fill="none" stroke="currentColor" stroke-width="1.8">
+            <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand-secondary" fill="none" stroke="currentColor" stroke-width="1.8">
               <path d="M12 21s7-4.4 7-10a7 7 0 1 0-14 0c0 5.6 7 10 7 10z"></path>
               <circle cx="12" cy="11" r="2"></circle>
             </svg>

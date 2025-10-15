@@ -21,9 +21,9 @@
     }
   </script>
 </head>
-<body class="min-h-screen bg-gradient-to-br from-brand.soft/60 via-white to-white text-brand-text antialiased">
+<body class="min-h-screen bg-gradient-to-br from-brand-soft/60 via-white to-white text-brand-text antialiased">
   <div class="max-w-7xl mx-auto px-4 pt-6">
-    <a href="/index.php" class="inline-flex items-center gap-2 text-sm text-neutral-600 hover:text-brand.primary">
+    <a href="/index.php" class="inline-flex items-center gap-2 text-sm text-neutral-600 hover:text-brand-primary">
       <!-- back arrow -->
       <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
       Back to Home
@@ -36,7 +36,7 @@
         <div class="px-6 py-6 text-center">
           <div class="flex items-center justify-center gap-2">
             <img src="/assets/img/logo.png" alt="Bar Sitting" class="h-8 w-8 rounded">
-            <span class="text-xl font-semibold text-brand.primary">Bar Sitting</span>
+            <span class="text-xl font-semibold text-brand-primary">Bar Sitting</span>
           </div>
 
           <h1 class="mt-4 text-2xl font-semibold text-neutral-900">Sign In</h1>
@@ -52,7 +52,7 @@
                 </svg>
               </span>
               <input type="email" name="email" required placeholder="you@email.com"
-                     class="w-full rounded-md border border-neutral-200 pl-10 pr-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand.secondary/70" />
+                     class="w-full rounded-md border border-neutral-200 pl-10 pr-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-secondary/70" />
             </div>
 
             <!-- password -->
@@ -65,18 +65,18 @@
                 </svg>
               </span>
               <input type="password" name="password" required placeholder="Your password"
-                     class="w-full rounded-md border border-neutral-200 pl-10 pr-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand.secondary/70" />
+                     class="w-full rounded-md border border-neutral-200 pl-10 pr-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-secondary/70" />
             </div>
 
             <button type="submit"
-                    class="w-full mt-4 inline-flex justify-center rounded-md bg-brand.primary text-white font-semibold py-2.5 hover:brightness-110">
+                    class="w-full mt-4 inline-flex justify-center rounded-md bg-brand-primary text-white font-semibold py-2.5 hover:brightness-110">
               Sign In
             </button>
           </form>
 
           <p class="mt-5 text-sm text-neutral-600">
-            Don’t have an account?
-            <a href="/signup.php" class="text-brand.primary font-medium hover:underline">Create one</a>
+            Don't have an account?
+            <a href="/signup.php" class="text-brand-primary font-medium hover:underline">Create one</a>
           </p>
         </div>
       </div>
